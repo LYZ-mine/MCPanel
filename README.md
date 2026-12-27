@@ -6,6 +6,19 @@
 
 > ✅ **v1.0.0 / v1.0.1 基础版已发布**（见 [Releases](../../releases)）。当前发行包仅含编译后的 Linux x64 程序、部署脚本与文档，**不含源码、Windows 桌面客户端与付费内容**。
 
+## 支持这个项目
+
+免费版会一直能用，不赞助也不影响使用。如果觉得项目有意思，欢迎来爱发电看看：
+
+- 爱发电主页：**[https://afdian.com/a/Windchaser_Studio](https://afdian.com/a/Windchaser_Studio)**
+- 作者：逐风工作室（个人创作者，一名喜欢折腾 Minecraft 服务器和嵌入式的初三学生）
+
+## 问题反馈
+
+使用中遇到**任何报错、异常或建议**，欢迎发邮件告诉我（建议附上报错截图、系统版本和复现步骤， logs 里请先删掉密钥等敏感信息）：
+
+- 邮箱：**[2586402820@qq.com](mailto:2586402820@qq.com)**
+
 ## 这是什么
 
 MCPanel 想做的事很简单：让开 MC 服务器这件事，不用从"先学三天 Linux"开始。
@@ -29,7 +42,7 @@ sha256sum -c SHA256SUMS
 sudo bash install.sh --local-dir "$PWD" --https
 ```
 
-脚本会自动检测公网 IP，打印访问地址（含随机安全入口）和首次管理员密钥。浏览器打开即可登录，新建实例后会自动下载服务端核心与合适的 Java，启动时会弹出连接地址与云安全组放行提示。详细步骤见 [`部署指南-v1.0.1.md`](部署指南-v1.0.1.md)（或 Releases 中的部署指南）。
+脚本会自动检测公网 IP，打印访问地址（含随机安全入口）和首次管理员密钥。浏览器打开即可登录，新建实例后会自动下载服务端核心与合适的 Java，启动时会弹出连接地址与云安全组放行提示。详细步骤见 [`docs/重装部署指南.md`](docs/重装部署指南.md)（或 Releases 中的部署指南）。
 
 ## 平台
 
@@ -46,13 +59,6 @@ sudo bash install.sh --local-dir "$PWD" --https
 - [ ] Windows 桌面客户端（后续版本）
 - [ ] 增强功能与付费校验（后续版本，未开放）
 
-## 支持这个项目
-
-免费版会一直能用，不赞助也不影响使用。如果觉得项目有意思，欢迎来爱发电看看：
-
-- 爱发电主页：**[https://afdian.com/a/Windchaser_Studio](https://afdian.com/a/Windchaser_Studio)**
-- 作者：逐风工作室（个人创作者，一名喜欢折腾 Minecraft 服务器和嵌入式的初三学生）
-
 ## 使用许可
 
 本发布包**不公开源码，保留所有权利**。
@@ -66,3 +72,80 @@ sudo bash install.sh --local-dir "$PWD" --https
 - 本项目**不包含**任何 Minecraft 游戏文件或 Mojang 资源；服务端核心需自行从官方源下载
 - 本项目与 Mojang / Microsoft 无任何关联
 - MCPanel 目前为个人业余项目，更新节奏会受学业影响（考试前可能变慢），请见谅
+
+---
+
+# MCPanel · Windchaser Studio
+
+> A Minecraft server management panel built by a junior high school student in his spare time: install it on a Linux server, then manage multiple servers, allocate memory, edit properties, and back up or switch worlds from a web browser.
+
+![status](https://img.shields.io/badge/status-v1.0.1%20released-green) ![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
+
+> ✅ **v1.0.0 / v1.0.1 Basic Edition released** (see [Releases](../../releases)). The release package contains only the compiled Linux x64 program, deployment scripts, and documentation — **no source code, no Windows desktop client, and no paid features**.
+
+## Support this project
+
+The free edition will always stay free — no sponsorship required. If you like the project, feel free to visit the Afdian page:
+
+- Afdian: **[https://afdian.com/a/Windchaser_Studio](https://afdian.com/a/Windchaser_Studio)**
+- Author: Windchaser Studio (an individual creator, a junior high school student who enjoys tinkering with Minecraft servers and embedded systems)
+
+## Report an Issue
+
+If you run into **any error, unexpected behavior, or have a suggestion**, please email me (include a screenshot, your OS version, and steps to reproduce; remove any API keys or other secrets from logs first):
+
+- Email: **[2586402820@qq.com](mailto:2586402820@qq.com)**
+
+## What is MCPanel
+
+The goal is simple: running a Minecraft server shouldn't start with "spend three days learning Linux".
+
+- **One-click setup**: a single install script configures HTTPS, a random security entry, and systemd auto-start
+- **Official sources**: Paper / Purpur / Fabric / Quilt / Forge / NeoForge / Vanilla; fastest-mirror selection and resumable downloads
+- **Multiple instances & memory**: manage independent ports, RAM, and JVM arguments in the browser
+- **Properties & worlds**: edit `server.properties`, export / import / hot-backup / switch between worlds
+- **Live console**: SSE real-time logs, command sending, resource stats, and automatic error diagnosis
+- **Connection popup**: shows the full `public IP:port` and cloud security-group steps on successful start
+- **Free forever**: 2 instances, console, basic properties, manual backup / export / world switching
+
+## Quick Start
+
+Download `mcpanel-v1.0.1-linux-x64.tar.gz` and `SHA256SUMS` from [Releases](../../releases) and upload them to an Ubuntu 22.04 / Debian 12 server:
+
+```bash
+tar -xzf mcpanel-v1.0.1-linux-x64.tar.gz
+cd mcpanel-v1.0.1-linux-x64
+sha256sum -c SHA256SUMS
+sudo bash install.sh --local-dir "$PWD" --https
+```
+
+The script detects your public IP and prints the full access URL (with a random security entry) and the initial admin key. Open the URL in a browser to log in; creating an instance automatically downloads the server core and a compatible Java runtime, and starting it pops up the connection address and security-group instructions. See the deployment guide in Releases for full details.
+
+## Platforms
+
+| Platform | Status |
+|---|---|
+| Linux server (daemon + web panel, multi-instance) | ✅ v1.0.1 released |
+| Windows desktop client | ⏳ Planned |
+
+## Roadmap
+
+- [x] Requirements and v1.0 plan
+- [x] v1.0 free basic edition: installer + daemon + web panel + official source downloader
+- [x] World backup & switching, properties panel, resource monitoring, automatic error diagnosis
+- [ ] Windows desktop client (planned)
+- [ ] Enhanced features & payment verification (planned, not open yet)
+
+## License
+
+This release **does not include source code. All rights reserved**.
+
+- **Allowed**: personal deployment on your own server.
+- **Prohibited**: reverse engineering, modified redistribution, derivative works, commercial use, resale, or removing attribution.
+- Contact the author (Windchaser Studio) for written permission for any other use.
+
+## Notes
+
+- This project **does not include** any Minecraft game files or Mojang assets; server cores must be downloaded from official sources
+- MCPanel is not affiliated with Mojang / Microsoft
+- This is a personal hobby project; update pace may slow down during exam periods
