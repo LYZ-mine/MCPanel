@@ -2,9 +2,9 @@
 
 > 一个初中生课余独立开发的 Minecraft 服务器开服面板：在 Linux 服务器上装一下，就能用网页多开服务器、调内存、改参数、备份和切换存档。
 
-![status](https://img.shields.io/badge/status-v1.1.0%20released-green) ![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
+![status](https://img.shields.io/badge/status-v1.1.1%20released-green) ![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 
-> ✅ **v1.1.0 基础版已发布**（见 [Releases](./releases)）。当前发行包仅含编译后的 Linux x64 程序、部署脚本与文档，**不含源码、Windows 桌面客户端与付费内容**。
+> ✅ **v1.1.1 基础版已发布**（见 [Releases](./releases)）。当前发行包仅含编译后的 Linux x64 程序、部署脚本与文档，**不含源码、Windows 桌面客户端与付费内容**。
 
 ## 支持这个项目
 
@@ -30,15 +30,16 @@ MCPanel 想做的事很简单：让开 MC 服务器这件事，不用从"先学�
 - **实时控制台**：SSE 实时日志、指令发送、资源统计、故障自动解析
 - **连接提示**：启动成功自动弹出完整 `公网IP:端口` 与云安全组放行步骤
 - **中英双语**：全界面支持中文 / English 随时切换，安装时可用 `--lang zh|en` 选择默认语言
+- **脱敏日志导出**：一键导出已脱敏诊断日志下载到本地；自动上报失败时弹窗询问是否导出并手动发邮件给开发者
 - **免费基础版永久可用**：2 个实例、多开、内存调配、控制台、基础参数、手动备份 / 导出 / 切换存档
 
 ## 快速开始
 
-从 [Releases](./releases) 下载最新 `mcpanel-v1.1.0-linux-x64.tar.gz` 与 `SHA256SUMS`，上传到 Ubuntu 22.04 / Debian 12 服务器：
+从 [Releases](./releases) 下载最新 `mcpanel-v1.1.1-linux-x64.tar.gz` 与 `SHA256SUMS`，上传到 Ubuntu 22.04 / Debian 12 服务器：
 
 ```bash
-tar -xzf mcpanel-v1.1.0-linux-x64.tar.gz
-cd mcpanel-v1.1.0-linux-x64
+tar -xzf mcpanel-v1.1.1-linux-x64.tar.gz
+cd mcpanel-v1.1.1-linux-x64
 sha256sum -c SHA256SUMS
 sudo bash install.sh --local-dir "$PWD" --https --lang zh
 ```
@@ -49,7 +50,7 @@ sudo bash install.sh --local-dir "$PWD" --https --lang zh
 
 | 端 | 状态 |
 |---|---|
-| Linux 服务端（守护进程 + 网页面板，多实例） | ✅ v1.0.1 已发布 |
+| Linux 服务端（守护进程 + 网页面板，多实例） | ✅ v1.1.1 已发布 |
 | Windows 桌面客户端 | ⏳ 后续版本 |
 
 ## 路线图（Roadmap）
@@ -57,7 +58,7 @@ sudo bash install.sh --local-dir "$PWD" --https --lang zh
 - [x] 需求梳理与 v1.0 项目计划
 - [x] v1.0 免费基础版：一键安装脚本 + 守护进程 + 网页面板 + 官方源安装器
 - [x] 存档备份与切换、参数面板、资源监控、故障自动解析
-- [x] v1.1.0 全英文界面、中英切换、安装时选择默认语言
+- [x] v1.1.1 脱敏日志导出下载、上报失败弹窗引导手动邮件反馈
 - [ ] Windows 桌面客户端（后续版本）
 - [ ] 增强功能与付费校验（后续版本，未开放）
 
@@ -81,9 +82,9 @@ sudo bash install.sh --local-dir "$PWD" --https --lang zh
 
 > A Minecraft server management panel built by a junior high school student in his spare time: install it on a Linux server, then manage multiple servers, allocate memory, edit properties, and back up or switch worlds from a web browser.
 
-![status](https://img.shields.io/badge/status-v1.1.0%20released-green) ![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
+![status](https://img.shields.io/badge/status-v1.1.1%20released-green) ![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 
-> ✅ **v1.1.0 Basic Edition released** (see [Releases](./releases)). The release package contains only the compiled Linux x64 program, deployment scripts, and documentation — **no source code, no Windows desktop client, and no paid features**.
+> ✅ **v1.1.1 Basic Edition released** (see [Releases](./releases)). The release package contains only the compiled Linux x64 program, deployment scripts, and documentation — **no source code, no Windows desktop client, and no paid features**.
 
 ## Support this project
 
@@ -109,15 +110,16 @@ The goal is simple: running a Minecraft server shouldn't start with "spend three
 - **Live console**: SSE real-time logs, command sending, resource stats, and automatic error diagnosis
 - **Connection popup**: shows the full `public IP:port` and cloud security-group steps on successful start
 - **Bilingual UI**: full Chinese / English interface, switch anytime; choose the default language at install with `--lang zh|en`
+- **Redacted log export**: download redacted diagnostic logs locally; if upload fails, a dialog offers to export and email them manually
 - **Free forever**: 2 instances, console, basic properties, manual backup / export / world switching
 
 ## Quick Start
 
-Download `mcpanel-v1.1.0-linux-x64.tar.gz` and `SHA256SUMS` from [Releases](./releases) and upload them to an Ubuntu 22.04 / Debian 12 server:
+Download `mcpanel-v1.1.1-linux-x64.tar.gz` and `SHA256SUMS` from [Releases](./releases) and upload them to an Ubuntu 22.04 / Debian 12 server:
 
 ```bash
-tar -xzf mcpanel-v1.1.0-linux-x64.tar.gz
-cd mcpanel-v1.1.0-linux-x64
+tar -xzf mcpanel-v1.1.1-linux-x64.tar.gz
+cd mcpanel-v1.1.1-linux-x64
 sha256sum -c SHA256SUMS
 sudo bash install.sh --local-dir "$PWD" --https --lang zh
 ```
@@ -128,7 +130,7 @@ The script detects your public IP and prints the full access URL (with a random 
 
 | Platform | Status |
 |---|---|
-| Linux server (daemon + web panel, multi-instance) | ✅ v1.0.1 released |
+| Linux server (daemon + web panel, multi-instance) | ✅ v1.1.1 released |
 | Windows desktop client | ⏳ Planned |
 
 ## Roadmap
@@ -136,7 +138,7 @@ The script detects your public IP and prints the full access URL (with a random 
 - [x] Requirements and v1.0 plan
 - [x] v1.0 free basic edition: installer + daemon + web panel + official source downloader
 - [x] World backup & switching, properties panel, resource monitoring, automatic error diagnosis
-- [x] v1.1.0 Full English UI, language switcher, default language at install
+- [x] v1.1.1 Redacted diagnostic log export, manual email fallback on upload failure
 - [ ] Windows desktop client (planned)
 - [ ] Enhanced features & payment verification (planned, not open yet)
 
